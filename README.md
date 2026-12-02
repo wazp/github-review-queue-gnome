@@ -1,6 +1,6 @@
 # GitHub Review Queue for GNOME
 
-A GNOME Shell extension that shows how many open pull requests are waiting for your review, right in the top bar. It's the passive companion to the GitHub Review Queue Vicinae extension.
+A GNOME Shell extension that shows how many open pull requests are waiting for your review, right in the top bar. It's the passive companion to the [GitHub Review Queue](https://github.com/wazp/vicinae-github-review-queue) Vicinae extension.
 
 ## Features
 
@@ -13,7 +13,7 @@ A GNOME Shell extension that shows how many open pull requests are waiting for y
 
 - GNOME Shell 50
 - [GitHub CLI](https://cli.github.com/) at `/usr/bin/gh`, logged in (`gh auth login`). The extension never handles your token, `gh` does.
-- Optional: [Vicinae](https://vicinae.com) with the review-queue extension, for the "Open review queue" menu item
+- Optional: [Vicinae](https://vicinae.com) with the [review queue extension](https://github.com/wazp/vicinae-github-review-queue), for the "Open review queue" menu item
 
 ## Install
 
