@@ -1,0 +1,9 @@
+{
+  "uuid": "github-review-queue@wazp",
+  "name": "GitHub Review Queue",
+  "description": "Shows the number of open pull requests awaiting your review in the top bar. Uses the gh CLI for authentication.",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.github-review-queue",
+  "url": "https://github.com/wazp/github-review-queue-gnome",
+  "version-name": "0.1.0"
+}

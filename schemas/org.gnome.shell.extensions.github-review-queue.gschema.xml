@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.github-review-queue"
+          path="/org/gnome/shell/extensions/github-review-queue/">
+    <key name="refresh-interval" type="u">
+      <range min="60" max="3600"/>
+      <default>300</default>
+      <summary>Refresh interval in seconds</summary>
+    </key>
+    <key name="include-drafts" type="b">
+      <default>false</default>
+      <summary>Count draft pull requests</summary>
+    </key>
+    <key name="hide-zero" type="b">
+      <default>true</default>
+      <summary>Hide the count when there is nothing to review</summary>
+    </key>
+    <key name="search-query" type="s">
+      <default>'is:pr is:open review-requested:@me'</default>
+      <summary>GitHub search query</summary>
+      <description>Any GitHub issue search query. "-is:draft" is appended when drafts are excluded.</description>
+    </key>
+    <key name="vicinae-command" type="s">
+      <default>'@wazp/github-review-queue:my-review-requests'</default>
+      <summary>Vicinae command entrypoint to launch from the menu</summary>
+    </key>
+  </schema>
+</schemalist>

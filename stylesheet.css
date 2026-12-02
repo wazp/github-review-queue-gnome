@@ -1,0 +1,20 @@
+.grq-box {
+  spacing: 4px;
+}
+
+.grq-label {
+  font-weight: bold;
+  font-feature-settings: "tnum";
+}
+
+.grq-idle .system-status-icon {
+  opacity: 0.5;
+}
+
+.grq-active .grq-label {
+  color: -st-accent-color;
+}
+
+.grq-error .grq-label {
+  color: #e66100;
+}
