@@ -29,6 +29,17 @@ On Wayland, log out and back in, then:
 gnome-extensions enable github-review-queue@wazp
 ```
 
+## Update
+
+`make install` symlinks your clone, so updating is just:
+
+```bash
+git pull
+make schemas
+```
+
+Then log out and back in (Wayland) so GNOME Shell loads the new code.
+
 ## Development
 
 | Command | What it does |
