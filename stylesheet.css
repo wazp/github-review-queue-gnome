@@ -1,18 +1,17 @@
 .grq-box {
-  spacing: 4px;
+  spacing: 2px;
+}
+
+.grq-box .system-status-icon {
+  padding-right: 0;
 }
 
 .grq-label {
-  font-weight: bold;
   font-feature-settings: "tnum";
 }
 
 .grq-idle .system-status-icon {
   opacity: 0.5;
-}
-
-.grq-active .grq-label {
-  color: -st-accent-color;
 }
 
 .grq-error .grq-label {
