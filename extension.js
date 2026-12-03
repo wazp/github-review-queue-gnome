@@ -123,6 +123,7 @@ class Indicator extends PanelMenu.Button {
         this.remove_style_class_name('grq-active');
         this.remove_style_class_name('grq-idle');
         this.remove_style_class_name('grq-error');
+        this._icon.opacity = 255;
 
         if (this._error) {
             this.add_style_class_name('grq-error');
@@ -141,6 +142,7 @@ class Indicator extends PanelMenu.Button {
 
         const n = this._count;
         this.add_style_class_name(n > 0 ? 'grq-active' : 'grq-idle');
+        this._icon.opacity = n > 0 ? 255 : 128;
         this._label.text = String(n);
         this._label.visible = n > 0 || !this._settings.get_boolean('hide-zero');
         this._statusItem.label.text = n === 0

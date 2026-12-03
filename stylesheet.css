@@ -10,10 +10,6 @@
   font-feature-settings: "tnum";
 }
 
-.grq-idle .system-status-icon {
-  opacity: 0.5;
-}
-
 .grq-error .grq-label {
   color: #e66100;
 }
